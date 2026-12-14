@@ -1,0 +1,21 @@
+date,time,unit,type,temp_c,initials,action
+2026-12-12,09:00,Walk-in fridge,fridge,3.5,RK,
+2026-12-12,17:00,Walk-in fridge,fridge,4.0,RK,
+2026-12-12,09:05,Freezer 1,freezer,-19,RK,
+2026-12-12,17:05,Freezer 1,freezer,-18.5,RK,
+2026-12-12,12:30,Bain-marie,hot-hold,66,JS,
+2026-12-12,19:30,Bain-marie,hot-hold,58,JS,reheated curry to 80 C and reset dial
+2026-12-13,09:00,Walk-in fridge,fridge,6.5,RK,door left open; moved high-risk food to reach-in; rechecked 4.5 at 10:00
+2026-12-13,17:00,Walk-in fridge,fridge,5.5,RK,
+2026-12-13,09:05,Freezer 1,freezer,-18,RK,
+2026-12-13,12:30,Bain-marie,hot-hold,64,JS,
+2026-12-13,19:30,Bain-marie,hot-hold,65,JS,
+2026-12-13,13:10,Chicken biryani batch,cook,78,HB,
+2026-12-14,09:00,Walk-in fridge,fridge,4.5,RK,
+2026-12-14,17:00,Walk-in fridge,fridge,4.0,RK,
+2026-12-14,09:05,Freezer 1,freezer,-20,RK,
+2026-12-14,17:05,Freezer 1,freezer,-19,RK,
+2026-12-14,12:30,Bain-marie,hot-hold,63,JS,
+2026-12-14,19:30,Bain-marie,hot-hold,64,JS,
+2026-12-14,11:00,Chicken delivery,delivery-chilled,9.5,RK,rejected batch; supplier informed
+2026-12-14,13:00,Beef burger patty,cook,71,HB,

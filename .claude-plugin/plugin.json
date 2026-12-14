@@ -1,0 +1,35 @@
+{
+  "name": "restaurant-ops-skills",
+  "displayName": "Restaurant Ops Skills",
+  "version": "0.1.0",
+  "description": "Agent Skills that help Claude Code and Codex run the daily operations of a restaurant, cafe or cloud kitchen: plate cost and food cost % from your own recipes and prices, menu engineering (stars, plowhorses, puzzles, dogs) from your sales, supplier orders from the stock count with par levels and shelf-life caps, staff rota checks for cover, rest and hours, food safety temperature log reviews with corrective actions, and guest review replies in Bangla and English. Offline helper scripts; nothing is ordered, published or posted without you.",
+  "author": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "homepage": "https://github.com/saizul/restaurant-ops-skills",
+  "repository": "https://github.com/saizul/restaurant-ops-skills",
+  "license": "MIT",
+  "keywords": [
+    "restaurant",
+    "cafe",
+    "cloud-kitchen",
+    "food-cost",
+    "recipe-costing",
+    "menu-engineering",
+    "inventory",
+    "par-level",
+    "purchasing",
+    "staff-rota",
+    "scheduling",
+    "food-safety",
+    "temperature-log",
+    "haccp",
+    "reviews",
+    "bangla",
+    "bangladesh",
+    "agent-skills",
+    "claude-code",
+    "codex"
+  ]
+}

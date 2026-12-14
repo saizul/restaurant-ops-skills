@@ -1,0 +1,8 @@
+item,unit,on_hand,par,supplier,pack_size,pack_price,shelf_life_days,daily_use
+Chicken (whole),kg,6,30,Fresh Poultry Co,10,3200,3,9
+Beef,kg,14,25,City Meat House,5,3900,4,5
+Basmati rice,kg,18,50,Green Grain Traders,25,3500,180,6
+Onion,kg,4,40,Green Grain Traders,10,600,21,6
+Cooking oil,l,22,20,Green Grain Traders,5,950,180,1.5
+Egg,pcs,40,180,Fresh Poultry Co,30,390,14,25
+Milk,l,8,,Daily Dairy,,,,

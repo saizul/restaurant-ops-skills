@@ -1,0 +1,27 @@
+dish,ingredient,qty,unit,portions
+Chicken biryani,Chicken (whole),1500,g,8
+Chicken biryani,Basmati rice,1000,g,8
+Chicken biryani,Onion,500,g,8
+Chicken biryani,Ghee,150,g,8
+Chicken biryani,Spice mix,60,g,8
+Chicken biryani,Potato,500,g,8
+Beef kala bhuna,Beef,1000,g,5
+Beef kala bhuna,Onion,600,g,5
+Beef kala bhuna,Cooking oil,200,ml,5
+Beef kala bhuna,Spice mix,50,g,5
+Dal,Lentils,500,g,10
+Dal,Onion,200,g,10
+Dal,Cooking oil,100,ml,10
+Dal,Spice mix,20,g,10
+Beef burger,Beef,150,g,1
+Beef burger,Burger bun,1,pcs,1
+Beef burger,Cheese slice,1,pcs,1
+Beef burger,Onion,30,g,1
+Beef burger,Cooking oil,20,ml,1
+Paratha,Flour,1000,g,12
+Paratha,Ghee,120,g,12
+Egg curry,Egg,2,pcs,1
+Egg curry,Onion,80,g,1
+Egg curry,Cooking oil,25,ml,1
+Egg curry,Spice mix,8,g,1
+Egg curry,Tomato,60,g,1
